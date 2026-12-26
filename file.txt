@@ -3,6 +3,8 @@ TypeScript is compiled into JavaScript, ensuring it works in all JavaScript envi
 It’s widely used for web development on both the client and server sides.
 Developed by Microsoft, TypeScript is trusted by companies like Google, Slack, Airbnb, and Asana.
 Note: We are currently using TypeScript 5.0, which brings faster performance and new features.
+Basics
+By learning the basics of TypeScript, you can start writing type-safe JavaScript code and improve the quality of your web applications.
 
 Why Learn TypeScript?
 TypeScript is becoming the preferred language for modern web development due to its advantages over JavaScript:
@@ -16,5 +18,4 @@ Catch Bugs Early: TypeScript helps find bugs at compile time (before the code ru
 More Job Opportunities: As TypeScript becomes more popular, it opens more job opportunities, especially in companies working with large-scale web applications.
 TypeScript Tutorial Prerequisites:  JavaScript
 
-Basics
-By learning the basics of TypeScript, you can start writing type-safe JavaScript code and improve the quality of your web applications.
+
