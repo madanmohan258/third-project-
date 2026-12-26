@@ -13,3 +13,5 @@ console.log(typeof k3);
 console.log(typeof k4);
 # added cron job "05 13 26 12 6"
 
+# fixed the time zone 
+
