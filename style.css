@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Inline CSS</title>
+</head>
+
+<body>
+    <h2 style="color: green;">
+          Welcome to 
+          <i style="color: green;">
+              GeeksforGeeks
+          </i>
+      </h2>
+</body>
+
+</html>
+
