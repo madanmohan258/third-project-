@@ -12,4 +12,3 @@ console.log(typeof k2);
 console.log(typeof k3);
 console.log(typeof k4);
 
-# add comments on this for testing purpose
