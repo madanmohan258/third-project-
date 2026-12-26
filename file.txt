@@ -6,6 +6,10 @@ Note: We are currently using TypeScript 5.0, which brings faster performance and
 Basics
 By learning the basics of TypeScript, you can start writing type-safe JavaScript code and improve the quality of your web applications.
 
+
+
+
+
 Why Learn TypeScript?
 TypeScript is becoming the preferred language for modern web development due to its advantages over JavaScript:
 
